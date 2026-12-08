@@ -1,0 +1,4 @@
+http_segments: 16
+torrent_peer_columns: true
+browsers: [chrome, firefox, edge]
+languages: 86
